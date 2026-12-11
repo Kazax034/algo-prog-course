@@ -101,3 +101,14 @@ Console.WriteLine($"Стипендия: {scholarship} руб.");
 Console.WriteLine($"Расходы: {monthlyExpenses} руб.");
 Console.WriteLine($"Остаток за месяц: {moneyLeft} руб.");
 Console.WriteLine($"Остаток за семестр: {semesterMoney} руб.");
+
+Console.WriteLine();
+Console.WriteLine("Расчёт учебных занятий");
+
+int totalMinutes = 500;
+int minutesPerLesson = 45;
+
+int fullLessons = totalMinutes / minutesPerLesson;
+int remainingMinutes = totalMinutes % minutesPerLesson;
+
+Console.WriteLine($"{totalMinutes} минут = {fullLessons} полных занятий + {remainingMinutes} минут.");
